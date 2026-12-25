@@ -1,0 +1,28 @@
+# Nice File Index: support
+
+Nice File Index is a browser extension for Chrome, Edge and Firefox. It shows the folders of your computer as a clear index with search, sorting and previews, in Arabic, English and French.
+
+This repository is its public page for help and privacy. It holds no code.
+
+- [Privacy policy](PRIVACY.md)
+- [Report a problem or suggest something](https://github.com/hamzamg/nice-file-index-support/issues)
+- Email: hemza.messai.info@gmail.com
+
+Issues are public. Do not include private file names or paths in text or screenshots.
+
+## The folder still looks plain
+
+The browser leaves file access off for every new extension. Turn it on, then reload the folder:
+
+- **Chrome and Edge:** open `chrome://extensions` or `edge://extensions`, choose **Details** under Nice File Index, and turn on **Allow access to file URLs**.
+- **Firefox 153 and later:** open `about:addons`, choose Nice File Index, then turn on **Access local files on your computer** under **Permissions and data**.
+
+To open a folder, type its address in the address bar, such as `file:///C:/` on Windows, `file:///Users/` on macOS or `file:///home/` on Linux.
+
+## العربية
+
+هذه صفحة الدعم والخصوصية لإضافة Nice File Index، ولا تحتوي على الشفرة. إن بقي المجلد بمظهر المتصفح المعتاد، فعّل وصول الإضافة إلى الملفات المحلية من صفحة الإضافات في متصفحك، ثم أعد تحميل المجلد. للمساعدة: hemza.messai.info@gmail.com
+
+## Français
+
+Cette page est consacrée à l’aide et à la confidentialité de Nice File Index. Elle ne contient pas de code. Si un dossier garde l’apparence du navigateur, activez l’accès de l’extension aux fichiers locaux dans la page des extensions, puis rechargez le dossier. Aide : hemza.messai.info@gmail.com
