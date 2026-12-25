@@ -6,7 +6,7 @@ This repository is its public page for help and privacy. It holds no code.
 
 - [Privacy policy](PRIVACY.md)
 - [Report a problem or suggest something](https://github.com/hamzamg/nice-file-index-support/issues)
-- Email: hemza.messai.info@gmail.com
+- Email: hamza.messai.master@gmail.com
 
 Issues are public. Do not include private file names or paths in text or screenshots.
 
@@ -21,8 +21,8 @@ To open a folder, type its address in the address bar, such as `file:///C:/` on 
 
 ## العربية
 
-هذه صفحة الدعم والخصوصية لإضافة Nice File Index، ولا تحتوي على الشفرة. إن بقي المجلد بمظهر المتصفح المعتاد، فعّل وصول الإضافة إلى الملفات المحلية من صفحة الإضافات في متصفحك، ثم أعد تحميل المجلد. للمساعدة: hemza.messai.info@gmail.com
+هذه صفحة الدعم والخصوصية لإضافة Nice File Index، ولا تحتوي على الشفرة. إن بقي المجلد بمظهر المتصفح المعتاد، فعّل وصول الإضافة إلى الملفات المحلية من صفحة الإضافات في متصفحك، ثم أعد تحميل المجلد. للمساعدة: hamza.messai.master@gmail.com
 
 ## Français
 
-Cette page est consacrée à l’aide et à la confidentialité de Nice File Index. Elle ne contient pas de code. Si un dossier garde l’apparence du navigateur, activez l’accès de l’extension aux fichiers locaux dans la page des extensions, puis rechargez le dossier. Aide : hemza.messai.info@gmail.com
+Cette page est consacrée à l’aide et à la confidentialité de Nice File Index. Elle ne contient pas de code. Si un dossier garde l’apparence du navigateur, activez l’accès de l’extension aux fichiers locaux dans la page des extensions, puis rechargez le dossier. Aide : hamza.messai.master@gmail.com

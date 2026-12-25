@@ -34,7 +34,7 @@ A change to this policy appears on this page, with a new date.
 
 ## Contact
 
-Hemza Messai, hemza.messai.info@gmail.com
+Hemza Messai, hamza.messai.master@gmail.com
 
 ---
 
