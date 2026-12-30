@@ -10,6 +10,16 @@ This repository is its public page for help and privacy. It holds no code.
 
 Issues are public. Do not include private file names or paths in text or screenshots.
 
+## Install
+
+| Browser | Store |
+|---|---|
+| Chrome 123 or later | [Chrome Web Store](https://chromewebstore.google.com/detail/nice-file-index/ccmogijnblkadebfpcoijjidjppajcea) |
+| Edge | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/nice-file-index/aghcojkoenogappmiehghccnomhocbbi) |
+| Firefox 142 or later | [Firefox Browser Add-ons](https://addons.mozilla.org/firefox/addon/nice-file-index/) |
+
+Updates are automatic. After the installation a page opens and shows how to turn on file access.
+
 ## The folder still looks plain
 
 The browser leaves file access off for every new extension. Turn it on, then reload the folder:
@@ -21,8 +31,8 @@ To open a folder, type its address in the address bar, such as `file:///C:/` on 
 
 ## العربية
 
-هذه صفحة الدعم والخصوصية لإضافة Nice File Index، ولا تحتوي على الشفرة. إن بقي المجلد بمظهر المتصفح المعتاد، فعّل وصول الإضافة إلى الملفات المحلية من صفحة الإضافات في متصفحك، ثم أعد تحميل المجلد. للمساعدة: hamza.messai.master@gmail.com
+هذه صفحة الدعم والخصوصية لإضافة Nice File Index، ولا تحتوي على الشفرة. ثبّت الإضافة من متجر [Chrome](https://chromewebstore.google.com/detail/nice-file-index/ccmogijnblkadebfpcoijjidjppajcea) أو [Edge](https://microsoftedge.microsoft.com/addons/detail/nice-file-index/aghcojkoenogappmiehghccnomhocbbi) أو [Firefox](https://addons.mozilla.org/firefox/addon/nice-file-index/). إن بقي المجلد بمظهر المتصفح المعتاد، فعّل وصول الإضافة إلى الملفات المحلية من صفحة الإضافات في متصفحك، ثم أعد تحميل المجلد. للمساعدة: hamza.messai.master@gmail.com
 
 ## Français
 
-Cette page est consacrée à l’aide et à la confidentialité de Nice File Index. Elle ne contient pas de code. Si un dossier garde l’apparence du navigateur, activez l’accès de l’extension aux fichiers locaux dans la page des extensions, puis rechargez le dossier. Aide : hamza.messai.master@gmail.com
+Cette page est consacrée à l’aide et à la confidentialité de Nice File Index. Elle ne contient pas de code. Installez l’extension pour [Chrome](https://chromewebstore.google.com/detail/nice-file-index/ccmogijnblkadebfpcoijjidjppajcea), [Edge](https://microsoftedge.microsoft.com/addons/detail/nice-file-index/aghcojkoenogappmiehghccnomhocbbi) ou [Firefox](https://addons.mozilla.org/firefox/addon/nice-file-index/). Si un dossier garde l’apparence du navigateur, activez l’accès de l’extension aux fichiers locaux dans la page des extensions, puis rechargez le dossier. Aide : hamza.messai.master@gmail.com
