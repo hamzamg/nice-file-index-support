@@ -5,6 +5,7 @@ Nice File Index is a browser extension for Chrome, Edge and Firefox. It shows th
 This repository is its public page for help and privacy. It holds no code.
 
 - [Privacy policy](PRIVACY.md)
+- [Support the extension](SUPPORT.md), optional
 - [Report a problem or suggest something](https://github.com/hamzamg/nice-file-index-support/issues)
 - Email: hamza.messai.master@gmail.com
 
