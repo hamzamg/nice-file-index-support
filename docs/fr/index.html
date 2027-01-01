@@ -73,7 +73,10 @@
       </section>
       <section class="section">
         <h2>En 30 secondes</h2>
-        <video controls muted playsinline preload="metadata" width="1920" height="1080" poster="../media/poster-fr.jpg" src="../media/nice-file-index-fr.mp4" aria-label="Vidéo muette sous-titrée : ajouter l’extension, autoriser l’accès aux fichiers, ouvrir un dossier, y chercher et prévisualiser un fichier."></video>
+        <div class="video skeleton">
+          <a href="../media/nice-file-index-fr.mp4" aria-label="Lire la vidéo"><img src="../media/poster-fr.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></span></a>
+        </div>
+        <template id="video"><video controls muted playsinline autoplay width="1920" height="1080" poster="../media/poster-fr.webp" src="../media/nice-file-index-fr.mp4" aria-label="Vidéo muette sous-titrée : ajouter l’extension, autoriser l’accès aux fichiers, ouvrir un dossier, y chercher et prévisualiser un fichier."></video></template>
       </section>
       <section class="section">
         <h2>Ce que vous obtenez</h2>
@@ -151,7 +154,7 @@
           <a href="https://addons.mozilla.org/firefox/addon/nice-file-index/reviews/">Évaluer pour Firefox</a>
           <a href="https://github.com/hamzamg/nice-file-index-support/issues">Signaler un problème</a>
         </div>
-        <template id="ko-fi-card"><iframe class="ko-fi" src="https://ko-fi.com/hemza_messai/?hidefeed=true&amp;widget=true&amp;embed=true&amp;preview=true" title="Soutenir Nice File Index sur Ko-fi" height="712"></iframe></template>
+        <template id="ko-fi-card"><div class="ko-fi-frame skeleton" aria-busy="true"><iframe class="ko-fi" src="https://ko-fi.com/hemza_messai/?hidefeed=true&amp;widget=true&amp;embed=true&amp;preview=true" title="Soutenir Nice File Index sur Ko-fi" height="712"></iframe></div></template>
       </section>
       <div class="section papers">
         <details class="paper">
