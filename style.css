@@ -271,21 +271,43 @@ h1 {
   font-size: var(--text-l);
   text-wrap: pretty;
 }
-/* The stores' own badges. Their rules allow a change of size only: no new colors, corners or shadows. */
+/* The three buttons have one width and one inner distance, so the logos and the names line up. */
 .stores {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  width: fit-content;
+  margin-inline: auto;
   list-style: none;
 }
-.stores a {
-  display: block;
+.store {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  padding-inline: 1.25rem;
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 650;
+  line-height: 1.35;
+  text-decoration: none;
+  white-space: nowrap;
 }
-.stores img {
-  display: block;
-  width: auto;
-  height: 3.75rem;
+.store:hover {
+  border-color: var(--accent);
+  background: var(--surface-2);
+}
+.store img {
+  flex: none;
+}
+/* These two files have an empty edge. The scale gives every logo the same visible size. */
+.store [src*="edge"] {
+  transform: scale(1.08);
+}
+.store [src*="firefox"] {
+  transform: scale(1.05);
 }
 .button {
   display: flex;
@@ -688,7 +710,7 @@ footer ul {
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.5rem 1.75rem;
-  padding-block: 1.75rem 2.25rem;
+  padding-block: 1.75rem 1rem;
   list-style: none;
 }
 footer a {
@@ -697,6 +719,12 @@ footer a {
   gap: 0.5rem;
   min-height: 2rem;
 }
+footer p {
+  padding-block-end: 1.5rem;
+  color: var(--ink-3);
+  font-size: 0.875rem;
+  text-align: center;
+}
 footer svg {
   width: 1.125rem;
   height: 1.125rem;
@@ -704,8 +732,7 @@ footer svg {
 
 @media (max-width: 52rem) {
   .stores {
-    flex-direction: column;
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr);
   }
   .cards {
     grid-template-columns: minmax(0, 1fr);
