@@ -1,5 +1,5 @@
 // The page works without this file. It remembers the theme, keeps the section when the language changes,
-// and loads Ko-fi's card when a visitor asks for it.
+// and loads the video and Ko-fi's card when a visitor asks for them.
 const root = document.documentElement;
 const systemDark = matchMedia('(prefers-color-scheme: dark)');
 
@@ -66,8 +66,26 @@ document.addEventListener('DOMContentLoaded', () => {
   cardButton.hidden = false;
   cardButton.addEventListener('click', () => {
     const card = document.getElementById('ko-fi-card').content.cloneNode(true).firstElementChild;
+    const frame = card.querySelector('iframe');
+    frame.addEventListener('load', () => {
+      card.classList.remove('skeleton');
+      card.removeAttribute('aria-busy');
+    });
     cardButton.replaceWith(card);
-    card.focus();
+    frame.focus();
+  });
+
+  const videoLink = document.querySelector('.video a');
+  const picture = videoLink.querySelector('img');
+  const showPicture = () => videoLink.parentElement.classList.remove('skeleton');
+  if (picture.complete && picture.naturalWidth) showPicture();
+  else picture.addEventListener('load', showPicture);
+  videoLink.addEventListener('click', (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    const video = document.getElementById('video').content.cloneNode(true).firstElementChild;
+    videoLink.replaceWith(video);
+    video.focus();
   });
 
   openSection();
