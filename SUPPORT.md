@@ -1,5 +1,7 @@
 # Support Nice File Index
 
+Read this on the project page: **[English](https://hamzamg.github.io/nice-file-index-support/#support)** · **[العربية](https://hamzamg.github.io/nice-file-index-support/ar/#support)** · **[Français](https://hamzamg.github.io/nice-file-index-support/fr/#support)**
+
 Nice File Index is free, and every feature stays open to everyone. If it helps you, you can support its development.
 
 **[Support on Ko-fi](https://ko-fi.com/hemza_messai)**
