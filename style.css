@@ -1,0 +1,221 @@
+/* The page follows the look of the extension: cool surfaces, one blue, and color on the file icons only. */
+@font-face {
+  font-family: Vazirmatn;
+  src: url("fonts/vazirmatn-latin-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Vazirmatn;
+  src: url("fonts/vazirmatn-arabic-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#ffffff, #161b23);
+  --surface: light-dark(#eef2f8, #1f2732);
+  --line: light-dark(#d5dce7, #364150);
+  --ink: light-dark(#17202e, #e8edf4);
+  --ink-2: light-dark(#4a5769, #aeb9c8);
+  --accent: light-dark(#1d5fd1, #8ab4f8);
+  --on-accent: light-dark(#ffffff, #10203a);
+  --find: light-dark(#a86208, #e9b44c);
+  --look: light-dark(#b03374, #f291bf);
+  --private: light-dark(#1b7a4b, #6bcf9b);
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.0625rem/1.65 Vazirmatn, system-ui, sans-serif;
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+.wrap {
+  width: min(100% - 2.5rem, 68rem);
+  margin-inline: auto;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding-block: 1.25rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-weight: 600;
+}
+header nav {
+  display: flex;
+  gap: 1.25rem;
+}
+header nav a {
+  color: var(--ink-2);
+  text-decoration: none;
+}
+header nav a:hover {
+  color: var(--ink);
+}
+header nav a[aria-current] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.intro {
+  padding-block: clamp(2rem, 6vw, 4.5rem) clamp(2rem, 4vw, 3rem);
+}
+h1 {
+  max-width: 18ch;
+  margin: 0 0 1.25rem;
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  font-weight: 650;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+:lang(ar) h1 {
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+.intro p {
+  max-width: 38rem;
+  margin: 0 0 1.75rem;
+  color: var(--ink-2);
+  font-size: 1.1875rem;
+}
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.stores a {
+  display: block;
+  padding: 0.625rem 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.stores a:hover {
+  text-decoration: underline;
+}
+
+video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--surface);
+}
+
+/* The benefits read like the rows of a folder. */
+.benefits {
+  margin-block: clamp(3rem, 7vw, 5rem);
+  padding: 0;
+  list-style: none;
+}
+.benefits li {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 18rem) minmax(0, 1fr);
+  gap: 0.25rem 1.25rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.benefits li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.benefits svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.find {
+  color: var(--find);
+}
+.look {
+  color: var(--look);
+}
+.private {
+  color: var(--private);
+}
+h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 650;
+  line-height: 1.45;
+}
+.benefits p {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.step {
+  margin-bottom: clamp(3rem, 7vw, 5rem);
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border-radius: 0.75rem;
+  background: var(--surface);
+}
+.step p,
+.step ul {
+  max-width: 44rem;
+  margin: 0.625rem 0 0;
+}
+.step ul {
+  padding-inline-start: 1.25rem;
+}
+code {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.9375em;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+}
+footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  margin: 0;
+  padding: 1.75rem 0 2.5rem;
+  list-style: none;
+}
+
+@media (max-width: 44rem) {
+  .benefits li {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+  }
+  .benefits p {
+    grid-column: 2;
+  }
+}
