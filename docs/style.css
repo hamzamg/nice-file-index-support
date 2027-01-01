@@ -110,7 +110,8 @@ h1 {
   padding: 0;
   list-style: none;
 }
-.stores a {
+.stores a,
+.button {
   display: block;
   padding: 0.625rem 1.25rem;
   border-radius: 0.5rem;
@@ -119,7 +120,8 @@ h1 {
   font-weight: 600;
   text-decoration: none;
 }
-.stores a:hover {
+.stores a:hover,
+.button:hover {
   text-decoration: underline;
 }
 
@@ -192,6 +194,28 @@ h2 {
 .step ul {
   padding-inline-start: 1.25rem;
 }
+.support {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.25rem 1.5rem;
+  align-items: baseline;
+  margin-bottom: clamp(3rem, 7vw, 5rem);
+  scroll-margin-top: 1.5rem;
+}
+.support p {
+  grid-column: 1 / -1;
+  max-width: 44rem;
+  margin: 0.5rem 0 0;
+}
+.support .button {
+  display: inline-block;
+  margin-block: 0.5rem;
+}
+.languages {
+  display: flex;
+  gap: 1.25rem;
+}
+
 code {
   direction: ltr;
   unicode-bidi: isolate;
