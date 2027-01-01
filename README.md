@@ -2,7 +2,7 @@
 
 Nice File Index is a browser extension for Chrome, Edge and Firefox. It shows the folders of your computer as a clear index with search, sorting and previews, in Arabic, English and French.
 
-This repository is its public page for help and privacy. It does not hold the code of the extension. `docs/` holds the [project page](https://hamzamg.github.io/nice-file-index-support/) in English, Arabic and French: plain HTML and CSS, with no scripts, no tracking and nothing loaded from other sites. Its font, Vazirmatn, is under the [SIL Open Font License](docs/fonts/vazirmatn-OFL.txt). GitHub Pages publishes the `gh-pages` branch, a copy of `docs/`, so a change on `main` does not reach the page by itself.
+This repository is its public page for help and privacy. It does not hold the code of the extension. `docs/` holds the [project page](https://hamzamg.github.io/nice-file-index-support/) in English, Arabic and French: plain HTML and CSS, with no scripts, no tracking and nothing loaded from other sites. Its font, Vazirmatn, is under the [SIL Open Font License](docs/fonts/vazirmatn-OFL.txt). Its icons come from Font Awesome Free and Lucide ([licenses](docs/icons-LICENSE.txt)). The page repeats the text of `PRIVACY.md`, so change both together. GitHub Pages publishes the `gh-pages` branch, a copy of `docs/`, so a change on `main` does not reach the page by itself.
 
 - [Privacy policy](PRIVACY.md)
 - [Support the extension](SUPPORT.md), optional
