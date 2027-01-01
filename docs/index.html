@@ -73,7 +73,10 @@
       </section>
       <section class="section">
         <h2>See it in 30 seconds</h2>
-        <video controls muted playsinline preload="metadata" width="1920" height="1080" poster="media/poster-en.jpg" src="media/nice-file-index-en.mp4" aria-label="Silent video with captions: adding the extension, turning on file access, opening a folder, searching it and previewing a file."></video>
+        <div class="video skeleton">
+          <a href="media/nice-file-index-en.mp4" aria-label="Play the video"><img src="media/poster-en.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg></span></a>
+        </div>
+        <template id="video"><video controls muted playsinline autoplay width="1920" height="1080" poster="media/poster-en.webp" src="media/nice-file-index-en.mp4" aria-label="Silent video with captions: adding the extension, turning on file access, opening a folder, searching it and previewing a file."></video></template>
       </section>
       <section class="section">
         <h2>What you get</h2>
@@ -151,7 +154,7 @@
           <a href="https://addons.mozilla.org/firefox/addon/nice-file-index/reviews/">Rate it for Firefox</a>
           <a href="https://github.com/hamzamg/nice-file-index-support/issues">Report a problem</a>
         </div>
-        <template id="ko-fi-card"><iframe class="ko-fi" src="https://ko-fi.com/hemza_messai/?hidefeed=true&amp;widget=true&amp;embed=true&amp;preview=true" title="Support Nice File Index on Ko-fi" height="712"></iframe></template>
+        <template id="ko-fi-card"><div class="ko-fi-frame skeleton" aria-busy="true"><iframe class="ko-fi" src="https://ko-fi.com/hemza_messai/?hidefeed=true&amp;widget=true&amp;embed=true&amp;preview=true" title="Support Nice File Index on Ko-fi" height="712"></iframe></div></template>
       </section>
       <div class="section papers">
         <details class="paper">

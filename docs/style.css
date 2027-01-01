@@ -1,16 +1,17 @@
 /* The page shares the look of the extension: its colors, its font, its file icons and its window. */
+/* Each file holds only the letters and weights that the page uses. The Arabic one has the Latin letters too,
+   so the text changes its font once. */
 @font-face {
   font-family: Vazirmatn;
   src: url("fonts/vazirmatn-latin-variable.woff2") format("woff2");
-  font-weight: 100 900;
+  font-weight: 400 700;
   font-display: swap;
 }
 @font-face {
-  font-family: Vazirmatn;
+  font-family: "Vazirmatn Arabic";
   src: url("fonts/vazirmatn-arabic-variable.woff2") format("woff2");
-  font-weight: 100 900;
+  font-weight: 400 700;
   font-display: swap;
-  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF;
 }
 
 :root {
@@ -68,7 +69,12 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 400 var(--text-m) / 1.7 Vazirmatn, system-ui, sans-serif;
+  /* The next fonts are about as wide as Vazirmatn, so the lines stay in place when it arrives. */
+  font: 400 var(--text-m) / 1.7 Vazirmatn, Roboto, Arial, sans-serif;
+}
+html[lang="ar"] body,
+[lang="ar"] {
+  font-family: "Vazirmatn Arabic", system-ui, sans-serif;
 }
 h1,
 h2,
@@ -512,14 +518,63 @@ h1 {
 }
 
 /* Video */
-video {
-  display: block;
-  width: 100%;
-  height: auto;
+/* A picture with a play button. The player and the video load after the press. */
+.video {
+  overflow: hidden;
   aspect-ratio: 16 / 9;
   border: 1px solid var(--line);
   border-radius: var(--radius-l);
+}
+.video a {
+  position: relative;
+  display: block;
+  height: 100%;
+}
+.video a:focus-visible {
+  outline-offset: -4px;
+  border-radius: var(--radius-l);
+}
+.video img,
+video {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  margin: auto;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: var(--shadow);
+}
+.video a:hover .play {
+  background: var(--accent-2);
+}
+.play svg {
+  width: 2rem;
+  height: 2rem;
+  fill: currentColor;
+}
+/* The place of a part that still loads. page.js removes the class when the part is there. */
+.skeleton {
   background: var(--surface-2);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton {
+    background: linear-gradient(100deg, var(--surface-2) 40%, var(--line) 50%, var(--surface-2) 60%) 100% 0 / 300% 100%;
+    animation: skeleton 1.6s linear infinite;
+  }
+}
+@keyframes skeleton {
+  to {
+    background-position: 0 0;
+  }
 }
 
 /* Cards: the features look like the tiles of the grid view, the steps like plain notes. */
@@ -623,6 +678,14 @@ video {
   font-size: var(--text-s);
 }
 /* Ko-fi draws its card for a light page. */
+.ko-fi-frame {
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-m);
+}
+.ko-fi-frame.skeleton .ko-fi {
+  opacity: 0;
+}
 .ko-fi {
   display: block;
   width: 100%;
