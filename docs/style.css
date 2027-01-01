@@ -81,11 +81,12 @@ header nav a[aria-current] {
 }
 
 .intro {
+  text-align: center;
   padding-block: clamp(2rem, 6vw, 4.5rem) clamp(2rem, 4vw, 3rem);
 }
 h1 {
   max-width: 18ch;
-  margin: 0 0 1.25rem;
+  margin: 0 auto 1.25rem;
   font-size: clamp(2.25rem, 6vw, 4rem);
   font-weight: 650;
   line-height: 1.12;
@@ -98,13 +99,14 @@ h1 {
 }
 .intro p {
   max-width: 38rem;
-  margin: 0 0 1.75rem;
+  margin: 0 auto 1.75rem;
   color: var(--ink-2);
   font-size: 1.1875rem;
 }
 .stores {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.75rem;
   margin: 0;
   padding: 0;
@@ -112,7 +114,9 @@ h1 {
 }
 .stores a,
 .button {
-  display: block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
   padding: 0.625rem 1.25rem;
   border-radius: 0.5rem;
   background: var(--accent);
@@ -194,7 +198,8 @@ h2 {
 .step ul {
   padding-inline-start: 1.25rem;
 }
-.support {
+.support,
+.panel {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 0.25rem 1.5rem;
@@ -202,14 +207,72 @@ h2 {
   margin-bottom: clamp(3rem, 7vw, 5rem);
   scroll-margin-top: 1.5rem;
 }
-.support p {
+.support > p,
+.panel > p,
+.text {
   grid-column: 1 / -1;
   max-width: 44rem;
   margin: 0.5rem 0 0;
 }
 .support .button {
-  display: inline-block;
   margin-block: 0.5rem;
+}
+/* Help and the privacy policy appear when a link asks for them. "Back to the top" closes them again. */
+.panel:not(:target) {
+  display: none;
+}
+.panel {
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+.support:focus,
+.panel:focus {
+  outline: none;
+}
+.text h3,
+.text h4 {
+  margin: 1.5rem 0 0.25rem;
+  font-size: 1.0625rem;
+  font-weight: 650;
+}
+.text p,
+.text ul {
+  margin: 0.5rem 0 0;
+}
+.text ul {
+  padding-inline-start: 1.25rem;
+}
+.text a {
+  overflow-wrap: anywhere;
+}
+.original {
+  margin-top: 0.75rem;
+  padding-inline-start: 1.25rem;
+  border-inline-start: 2px solid var(--line);
+}
+.back,
+footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.back svg,
+footer svg {
+  flex: none;
+  width: 1.125rem;
+  height: 1.125rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.browser {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: currentColor;
 }
 .languages {
   display: flex;
