@@ -2,7 +2,7 @@
 
 Nice File Index is a browser extension for Chrome, Edge and Firefox. It shows the folders of your computer as a clear index with search, sorting and previews, in Arabic, English and French.
 
-This repository is its public page for help and privacy. It holds no code.
+This repository is its public page for help and privacy. It does not hold the code of the extension. `docs/` holds the project page in English, Arabic and French: plain HTML and CSS, with no scripts, no tracking and nothing loaded from other sites. Its font, Vazirmatn, is under the [SIL Open Font License](docs/fonts/vazirmatn-OFL.txt).
 
 - [Privacy policy](PRIVACY.md)
 - [Support the extension](SUPPORT.md), optional
