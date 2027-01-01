@@ -274,11 +274,6 @@ footer svg {
   height: 1.25rem;
   fill: currentColor;
 }
-.languages {
-  display: flex;
-  gap: 1.25rem;
-}
-
 code {
   direction: ltr;
   unicode-bidi: isolate;
