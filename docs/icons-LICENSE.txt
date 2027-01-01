@@ -1,10 +1,9 @@
-Store badges, in media/badges
-The badges of the Chrome Web Store, Microsoft Edge Add-ons and Firefox Browser Add-ons belong to Google, Microsoft and Mozilla.
-They offer them to developers for links to their own extensions. The files are unchanged.
-https://developer.chrome.com/docs/webstore/branding
-https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/add-ons-badge
-https://extensionworkshop.com/documentation/publish/promoting-your-extension/
-Google, Microsoft and Mozilla do not endorse this project.
+Browser logos, in media/browsers
+The logos of Chrome, Edge and Firefox are trademarks of Google, Microsoft and Mozilla. They only name the browser that each store link is for.
+Google, Microsoft and Mozilla do not endorse this project. No license to these logos comes with this repository.
+Chrome: https://www.google.com/chrome/static/images/chrome-logo-m100.svg
+Edge: @browser-logos/edge 2.0.7, https://github.com/alrra/browser-logos
+Firefox: @mozilla-protocol/core 22.0.0, https://github.com/mozilla/protocol
 
 Icons, inside the HTML files
 Lucide, https://lucide.dev
